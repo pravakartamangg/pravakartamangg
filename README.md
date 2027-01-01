@@ -1,9 +1,8 @@
 <h1 align="center">Hi 👋, I'm Pravakar Tamang</h1>
 <h3 align="center">A passionate frontend developer from Nepal</h3>
 
-- 🔭 I’m currently working on [Dhun](https://github.com/pravakartamangg/Dhun)
 
-- 🌱 I’m currently learning **Javascript, Typescript, React & Python**
+- 🌱 I’m currently learning **HTML, CSS, Javascript, Typescript, React & Python**
 
 - 📫 How to reach me **pravakartamang57@gmail.com**
 
